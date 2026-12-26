@@ -1,0 +1,11 @@
+Feature_A,Feature_B,Pairwise_|r|,Kept_Feature,Dropped_Feature
+num_compromised,num_root,0.999,num_root,num_compromised
+serror_rate,srv_serror_rate,0.9933,serror_rate,srv_serror_rate
+rerror_rate,srv_rerror_rate,0.9891,rerror_rate,srv_rerror_rate
+serror_rate,dst_host_serror_rate,0.978,dst_host_serror_rate,serror_rate
+srv_serror_rate,dst_host_serror_rate,0.9764,dst_host_serror_rate,srv_serror_rate
+serror_rate,dst_host_srv_serror_rate,0.9796,dst_host_srv_serror_rate,serror_rate
+srv_serror_rate,dst_host_srv_serror_rate,0.9846,dst_host_srv_serror_rate,srv_serror_rate
+dst_host_serror_rate,dst_host_srv_serror_rate,0.9847,dst_host_srv_serror_rate,dst_host_serror_rate
+rerror_rate,dst_host_srv_rerror_rate,0.9649,dst_host_srv_rerror_rate,rerror_rate
+srv_rerror_rate,dst_host_srv_rerror_rate,0.9698,dst_host_srv_rerror_rate,srv_rerror_rate

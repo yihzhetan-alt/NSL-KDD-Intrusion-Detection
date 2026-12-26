@@ -1,0 +1,40 @@
+Feature,Type,Unique_Values,Min,Max,Mean,Std,Skewness,IQR_Outlier_%,Categories_Sample
+duration,Discrete/Integer,758,0.0,42862.0,305.0541,2686.5556,11.53,0.0,-
+protocol_type,Categorical,3,-,-,-,-,-,-,"tcp, udp, icmp"
+service,Categorical,66,-,-,-,-,-,-,"http, private, domain_u, smtp, ftp_data ..."
+flag,Categorical,11,-,-,-,-,-,-,"SF, S0, REJ, RSTR, RSTO ..."
+src_bytes,Discrete/Integer,1665,0.0,381709090.0,24330.6282,2410805.402,157.56,10.82,-
+dst_bytes,Discrete/Integer,3922,0.0,5151385.0,3491.8472,88830.7183,54.78,18.65,-
+land,Binary,2,0.0,1.0,0.0001,0.0089,112.23,0.0,-
+wrong_fragment,Discrete/Integer,3,0.0,3.0,0.0237,0.2602,11.18,0.0,-
+urgent,Binary,2,0.0,1.0,0.0,0.0063,158.72,0.0,-
+hot,Discrete/Integer,22,0.0,77.0,0.198,2.1542,13.59,0.0,-
+num_failed_logins,Discrete/Integer,5,0.0,4.0,0.0012,0.0454,53.31,0.0,-
+logged_in,Binary,2,0.0,1.0,0.3948,0.4888,0.43,0.0,-
+num_compromised,Discrete/Integer,28,0.0,884.0,0.2279,10.4174,62.19,0.0,-
+root_shell,Binary,2,0.0,1.0,0.0015,0.0393,25.36,0.0,-
+su_attempted,Discrete/Integer,3,0.0,2.0,0.0013,0.0488,38.21,0.0,-
+num_root,Discrete/Integer,28,0.0,975.0,0.2498,11.5008,62.32,0.0,-
+num_file_creations,Discrete/Integer,20,0.0,40.0,0.0147,0.5296,52.14,0.0,-
+num_shells,Binary,2,0.0,1.0,0.0004,0.0189,52.88,0.0,-
+num_access_files,Discrete/Integer,7,0.0,8.0,0.0043,0.0985,41.75,0.0,-
+is_guest_login,Binary,2,0.0,1.0,0.0091,0.0951,10.32,0.0,-
+count,Discrete/Integer,466,1.0,511.0,84.5912,114.6735,1.5,2.49,-
+srv_count,Discrete/Integer,414,1.0,511.0,27.6988,72.4682,4.71,9.52,-
+serror_rate,Continuous,70,0.0,1.0,0.2863,0.4473,0.95,0.0,-
+srv_serror_rate,Continuous,56,0.0,1.0,0.2838,0.4476,0.96,0.0,-
+rerror_rate,Continuous,72,0.0,1.0,0.1186,0.3187,2.35,0.0,-
+srv_rerror_rate,Continuous,42,0.0,1.0,0.1203,0.3223,2.34,0.0,-
+same_srv_rate,Continuous,97,0.0,1.0,0.6606,0.4396,-0.57,0.0,-
+diff_srv_rate,Continuous,79,0.0,1.0,0.0624,0.1785,4.42,6.11,-
+srv_diff_host_rate,Continuous,57,0.0,1.0,0.0959,0.2566,2.89,0.0,-
+dst_host_count,Discrete/Integer,256,0.0,255.0,182.5321,98.9939,-0.84,0.0,-
+dst_host_srv_count,Discrete/Integer,256,0.0,255.0,115.063,110.6469,0.29,0.0,-
+dst_host_same_srv_rate,Continuous,101,0.0,1.0,0.5198,0.4489,-0.0,0.0,-
+dst_host_diff_srv_rate,Continuous,101,0.0,1.0,0.0825,0.1872,3.62,8.34,-
+dst_host_same_src_port_rate,Continuous,101,0.0,1.0,0.1475,0.3084,2.1,19.8,-
+dst_host_srv_diff_host_rate,Continuous,63,0.0,1.0,0.0318,0.1106,5.62,9.12,-
+dst_host_serror_rate,Continuous,100,0.0,1.0,0.2858,0.4453,0.96,0.0,-
+dst_host_srv_serror_rate,Continuous,88,0.0,1.0,0.2798,0.4461,0.98,0.0,-
+dst_host_rerror_rate,Continuous,101,0.0,1.0,0.1178,0.3059,2.36,0.0,-
+dst_host_srv_rerror_rate,Continuous,100,0.0,1.0,0.1188,0.3173,2.36,0.0,-
